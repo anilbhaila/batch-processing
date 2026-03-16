@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+data/
+fhvhv/
+gcp_creds.json
+*.csv
+*.parquet
+tmp/
+venv/
+zones/
+lib/
